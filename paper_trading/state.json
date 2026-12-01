@@ -3,9 +3,9 @@
   "strategy_name": "Swing Bullish BOS + strong ADX",
   "status": "Paper Trading Candidate",
   "created_at": "2026-07-04T04:09:48+00:00",
-  "last_run_at": "2026-11-30T22:28:21+00:00",
-  "last_data_time": "2026-11-30 22:00:00",
-  "next_trade_seq": 47,
+  "last_run_at": "2026-12-01T11:05:50+00:00",
+  "last_data_time": "2026-12-01 10:45:00",
+  "next_trade_seq": 48,
   "warnings": [
     "Consecutive losses reached 12 or more",
     "Recent 3 calendar months cumulative net_R below 0"
@@ -13,7 +13,7 @@
   "consistency": {
     "mismatch_rate": 0.0,
     "mismatches": 0,
-    "comparable_rows": 70
+    "comparable_rows": 69
   },
   "markets": {
     "BTC": {
@@ -34,7 +34,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "ETH": {
       "market": "ETH",
@@ -54,7 +54,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "SOL": {
       "market": "SOL",
@@ -74,27 +74,32 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "XRP": {
       "market": "XRP",
-      "position_status": "FLAT",
-      "trade_id": null,
-      "entry_time": null,
-      "entry_price": null,
-      "entry_close": null,
-      "atr_at_entry": null,
-      "risk_per_unit": null,
-      "stop_loss": null,
-      "take_profit": null,
-      "bars_held": 0,
+      "position_status": "OPEN",
+      "trade_id": "PT-000047-XRP",
+      "entry_time": "2026-12-01 03:30:00",
+      "entry_price": 0.9571913999999999,
+      "entry_close": 0.957,
+      "atr_at_entry": 0.005034999731166382,
+      "risk_per_unit": 0.015104999193499145,
+      "stop_loss": 0.9418950008065008,
+      "take_profit": 1.0023149975804975,
+      "bars_held": 29,
       "max_holding_bars": 64,
-      "signal_time": null,
-      "signal_details": {},
-      "unrealized_R": 0.0,
-      "mfe_R": 0.0,
-      "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "signal_time": "2026-12-01 03:30:00",
+      "signal_details": {
+        "adx_at_signal": 38.93594540933114,
+        "bos_level": 0.9558,
+        "swing_high_level": 0.9558,
+        "swing_low_level": 0.9148
+      },
+      "unrealized_R": 0.2592744262896545,
+      "mfe_R": 0.45680240770682223,
+      "mae_R": 0.529625979949938,
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "DOGE": {
       "market": "DOGE",
@@ -114,7 +119,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "ADA": {
       "market": "ADA",
@@ -134,7 +139,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "LINK": {
       "market": "LINK",
@@ -154,7 +159,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "AVAX": {
       "market": "AVAX",
@@ -174,7 +179,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     },
     "LTC": {
       "market": "LTC",
@@ -194,7 +199,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-11-30 22:00:00"
+      "last_processed_bar": "2026-12-01 10:45:00"
     }
   },
   "fetch_errors": {}
