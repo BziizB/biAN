@@ -1,6 +1,6 @@
 # Paper Trading Daily Report
 
-date: 2026-12-01
+date: 2026-12-02
 
 strategy: Swing Bullish BOS + strong ADX
 
@@ -8,21 +8,21 @@ status: Paper Trading Candidate. Not verified live alpha. Not a production heavy
 
 ## Summary
 
-- open_positions: 1 (XRP)
-- new_signals: 1
-- new_entries: 1
+- open_positions: 0 (none)
+- new_signals: 0
+- new_entries: 0
 - closed_trades: 0
 - daily_net_R: 0.0000
-- cumulative_net_R: -10.1435
-- trades: 46
-- avg_R: -0.22051048316776747
-- win_rate: 0.30434782608695654
-- profit_factor: 0.7169827484388478
+- cumulative_net_R: -10.1059
+- trades: 47
+- avg_R: -0.21501993666628572
+- win_rate: 0.3191489361702128
+- profit_factor: 0.7180303117663751
 - max_drawdown_R: 18.2582
-- current_drawdown_R: 10.7918
+- current_drawdown_R: 10.7542
 - positive_markets: 5
-- last_60_trades_avg_R: -0.22051048316776747
-- last_60_trades_profit_factor: 0.7169827484388478
+- last_60_trades_avg_R: -0.21501993666628572
+- last_60_trades_profit_factor: 0.7180303117663751
 - mismatch_rate: 0.0000%
 
 ## Warning Monitor
@@ -36,7 +36,7 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 
 | market | trades | net_R | avg_R |
 | --- | --- | --- | --- |
-| XRP | 2 | 1.8312 | 0.9156 |
+| XRP | 3 | 1.8687 | 0.6229 |
 | AVAX | 4 | 1.6769 | 0.4192 |
 | ADA | 5 | 0.3024 | 0.0605 |
 | LINK | 4 | 0.1388 | 0.0347 |
@@ -50,7 +50,6 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 
 | trade_id | market | entry_time | exit_time | exit_reason | net_R | mfe_R | mae_R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PT-000027-LINK | LINK | 2026-08-21 02:15:00 | 2026-08-21 07:15:00 | TP | 2.9223 | 3.0574 | 0.3062 |
 | PT-000028-LTC | LTC | 2026-08-08 20:45:00 | 2026-08-09 12:45:00 | TIME | 0.2148 | 1.3493 | 0.9305 |
 | PT-000029-LTC | LTC | 2026-09-05 02:45:00 | 2026-09-05 17:00:00 | TP | 2.8955 | 3.2019 | 0.0733 |
 | PT-000030-AVAX | AVAX | 2026-09-05 17:00:00 | 2026-09-06 09:00:00 | TIME | 0.9734 | 2.3223 | 0.3254 |
@@ -70,15 +69,16 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 | PT-000044-LTC | LTC | 2026-10-20 14:00:00 | 2026-10-20 15:15:00 | SL | -1.0925 | 0.4429 | 1.0109 |
 | PT-000045-BTC | BTC | 2026-10-21 09:00:00 | 2026-10-22 01:00:00 | TIME | 1.0570 | 2.3813 | 0.5075 |
 | PT-000046-BTC | BTC | 2026-11-23 05:30:00 | 2026-11-23 14:15:00 | TP | 2.8888 | 3.1793 | 0.7132 |
+| PT-000047-XRP | XRP | 2026-12-01 03:30:00 | 2026-12-01 19:30:00 | TIME | 0.0375 | 0.4767 | 0.8606 |
 
 ## Risk Mapping
 
 | risk_per_trade | estimated_return_pct | current_drawdown_pct | historical_max_dd_pct_estimate |
 | --- | --- | --- | --- |
 | 0.10% | -1.01% | 1.08% | 3.99% |
-| 0.25% | -2.54% | 2.70% | 9.97% |
-| 0.50% | -5.07% | 5.40% | 19.94% |
-| 1.00% | -10.14% | 10.79% | 39.88% |
+| 0.25% | -2.53% | 2.69% | 9.97% |
+| 0.50% | -5.05% | 5.38% | 19.94% |
+| 1.00% | -10.11% | 10.75% | 39.88% |
 
 Default recommendation: paper trading or small observation at 0.1% - 0.25% risk per trade. 0.5% is not recommended. 1.0% is forbidden.
 
