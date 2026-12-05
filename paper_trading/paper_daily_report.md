@@ -1,6 +1,6 @@
 # Paper Trading Daily Report
 
-date: 2026-12-04
+date: 2026-12-05
 
 strategy: Swing Bullish BOS + strong ADX
 
