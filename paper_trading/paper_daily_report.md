@@ -23,13 +23,12 @@ status: Paper Trading Candidate. Not verified live alpha. Not a production heavy
 - positive_markets: 5
 - last_60_trades_avg_R: -0.2550499945343194
 - last_60_trades_profit_factor: 0.6731156418330084
-- mismatch_rate: 1.6393%
+- mismatch_rate: 0.0000%
 
 ## Warning Monitor
 
 - WARNING: Consecutive losses reached 12 or more
 - WARNING: Recent 3 calendar months cumulative net_R below 0
-- WARNING: Backtest/realtime mismatch_rate above 1%: 1.64%
 
 If WARNING is triggered, pause new live-position recommendations and continue paper signal logging.
 
