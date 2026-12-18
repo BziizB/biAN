@@ -3,9 +3,9 @@
   "strategy_name": "Swing Bullish BOS + strong ADX",
   "status": "Paper Trading Candidate",
   "created_at": "2026-07-04T04:09:48+00:00",
-  "last_run_at": "2026-12-18T20:46:15+00:00",
-  "last_data_time": "2026-12-18 20:30:00",
-  "next_trade_seq": 50,
+  "last_run_at": "2026-12-18T23:57:46+00:00",
+  "last_data_time": "2026-12-18 23:30:00",
+  "next_trade_seq": 53,
   "warnings": [
     "Consecutive losses reached 12 or more",
     "Recent 3 calendar months cumulative net_R below 0"
@@ -13,7 +13,7 @@
   "consistency": {
     "mismatch_rate": 0.0,
     "mismatches": 0,
-    "comparable_rows": 61
+    "comparable_rows": 63
   },
   "markets": {
     "BTC": {
@@ -34,27 +34,32 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "ETH": {
       "market": "ETH",
-      "position_status": "FLAT",
-      "trade_id": null,
-      "entry_time": null,
-      "entry_price": null,
-      "entry_close": null,
-      "atr_at_entry": null,
-      "risk_per_unit": null,
-      "stop_loss": null,
-      "take_profit": null,
-      "bars_held": 0,
+      "position_status": "OPEN",
+      "trade_id": "PT-000050-ETH",
+      "entry_time": "2026-12-18 21:45:00",
+      "entry_price": 1528.495638,
+      "entry_close": 1528.19,
+      "atr_at_entry": 11.079696725008642,
+      "risk_per_unit": 33.23909017502592,
+      "stop_loss": 1494.9509098249741,
+      "take_profit": 1627.9072705250778,
+      "bars_held": 7,
       "max_holding_bars": 64,
-      "signal_time": null,
-      "signal_details": {},
-      "unrealized_R": 0.0,
-      "mfe_R": 0.0,
-      "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "signal_time": "2026-12-18 21:45:00",
+      "signal_details": {
+        "adx_at_signal": 41.2172409319841,
+        "bos_level": 1508.54,
+        "swing_high_level": 1508.54,
+        "swing_low_level": 1415.08
+      },
+      "unrealized_R": -0.33813049457185823,
+      "mfe_R": 0.19645543742669186,
+      "mae_R": 0.563794011849345,
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "SOL": {
       "market": "SOL",
@@ -74,7 +79,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "XRP": {
       "market": "XRP",
@@ -94,27 +99,32 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "DOGE": {
       "market": "DOGE",
-      "position_status": "FLAT",
-      "trade_id": null,
-      "entry_time": null,
-      "entry_price": null,
-      "entry_close": null,
-      "atr_at_entry": null,
-      "risk_per_unit": null,
-      "stop_loss": null,
-      "take_profit": null,
-      "bars_held": 0,
+      "position_status": "OPEN",
+      "trade_id": "PT-000051-DOGE",
+      "entry_time": "2026-12-18 21:45:00",
+      "entry_price": 0.048139626,
+      "entry_close": 0.04813,
+      "atr_at_entry": 0.00028911223560450293,
+      "risk_per_unit": 0.0008673367068135088,
+      "stop_loss": 0.04726266329318649,
+      "take_profit": 0.05073201012044053,
+      "bars_held": 7,
       "max_holding_bars": 64,
-      "signal_time": null,
-      "signal_details": {},
-      "unrealized_R": 0.0,
-      "mfe_R": 0.0,
-      "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "signal_time": "2026-12-18 21:45:00",
+      "signal_details": {
+        "adx_at_signal": 54.52255548534022,
+        "bos_level": 0.04802,
+        "swing_high_level": 0.04802,
+        "swing_low_level": 0.04537
+      },
+      "unrealized_R": -0.22968703899537568,
+      "mfe_R": 0.20753185998699172,
+      "mae_R": 0.4496523633051514,
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "ADA": {
       "market": "ADA",
@@ -134,7 +144,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "LINK": {
       "market": "LINK",
@@ -154,7 +164,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "AVAX": {
       "market": "AVAX",
@@ -174,27 +184,32 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "last_processed_bar": "2026-12-18 23:30:00"
     },
     "LTC": {
       "market": "LTC",
-      "position_status": "FLAT",
-      "trade_id": null,
-      "entry_time": null,
-      "entry_price": null,
-      "entry_close": null,
-      "atr_at_entry": null,
-      "risk_per_unit": null,
-      "stop_loss": null,
-      "take_profit": null,
-      "bars_held": 0,
+      "position_status": "OPEN",
+      "trade_id": "PT-000052-LTC",
+      "entry_time": "2026-12-18 21:45:00",
+      "entry_price": 42.188435999999996,
+      "entry_close": 42.18,
+      "atr_at_entry": 0.26640231169254797,
+      "risk_per_unit": 0.7992069350776438,
+      "stop_loss": 41.38079306492236,
+      "take_profit": 44.57762080523293,
+      "bars_held": 7,
       "max_holding_bars": 64,
-      "signal_time": null,
-      "signal_details": {},
-      "unrealized_R": 0.0,
-      "mfe_R": 0.0,
-      "mae_R": 0.0,
-      "last_processed_bar": "2026-12-18 20:30:00"
+      "signal_time": "2026-12-18 21:45:00",
+      "signal_details": {
+        "adx_at_signal": 44.51268221889002,
+        "bos_level": 42.05,
+        "swing_high_level": 42.05,
+        "swing_low_level": 39.68
+      },
+      "unrealized_R": -0.44644757739161234,
+      "mfe_R": 0.3753721180745908,
+      "mae_R": 0.4379341377536952,
+      "last_processed_bar": "2026-12-18 23:30:00"
     }
   },
   "fetch_errors": {}
