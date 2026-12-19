@@ -3,8 +3,8 @@
   "strategy_name": "Swing Bullish BOS + strong ADX",
   "status": "Paper Trading Candidate",
   "created_at": "2026-07-04T04:09:48+00:00",
-  "last_run_at": "2026-12-19T03:52:30+00:00",
-  "last_data_time": "2026-12-19 03:30:00",
+  "last_run_at": "2026-12-19T09:42:17+00:00",
+  "last_data_time": "2026-12-19 09:15:00",
   "next_trade_seq": 58,
   "warnings": [
     "Consecutive losses reached 12 or more",
@@ -27,7 +27,7 @@
       "risk_per_unit": 885.6781959291657,
       "stop_loss": 45917.24180407083,
       "take_profit": 49459.95458778749,
-      "bars_held": 9,
+      "bars_held": 32,
       "max_holding_bars": 64,
       "signal_time": "2026-12-19 01:15:00",
       "signal_details": {
@@ -36,10 +36,10 @@
         "swing_high_level": 46493.32,
         "swing_low_level": 42507.0
       },
-      "unrealized_R": 0.1324765773158844,
-      "mfe_R": 0.5377799771849596,
+      "unrealized_R": 0.20264604551059506,
+      "mfe_R": 0.762218154520305,
       "mae_R": 0.17943311772881024,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "ETH": {
       "market": "ETH",
@@ -52,7 +52,7 @@
       "risk_per_unit": 33.23909017502592,
       "stop_loss": 1494.9509098249741,
       "take_profit": 1627.9072705250778,
-      "bars_held": 23,
+      "bars_held": 46,
       "max_holding_bars": 64,
       "signal_time": "2026-12-18 21:45:00",
       "signal_details": {
@@ -61,10 +61,10 @@
         "swing_high_level": 1508.54,
         "swing_low_level": 1415.08
       },
-      "unrealized_R": 0.9994845173277658,
-      "mfe_R": 1.3845144303792332,
+      "unrealized_R": 1.1685287351572282,
+      "mfe_R": 1.8586549654243596,
       "mae_R": 0.563794011849345,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "SOL": {
       "market": "SOL",
@@ -77,7 +77,7 @@
       "risk_per_unit": 1.276127925636922,
       "stop_loss": 57.91387207436308,
       "take_profit": 63.01838377691077,
-      "bars_held": 12,
+      "bars_held": 35,
       "max_holding_bars": 64,
       "signal_time": "2026-12-19 00:30:00",
       "signal_details": {
@@ -86,10 +86,10 @@
         "swing_high_level": 58.65,
         "swing_low_level": 52.97
       },
-      "unrealized_R": 0.26349395953558236,
-      "mfe_R": 0.6112239880736872,
+      "unrealized_R": 0.8354225141401133,
+      "mfe_R": 1.1519221313696386,
       "mae_R": 0.3291206089627499,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "XRP": {
       "market": "XRP",
@@ -102,7 +102,7 @@
       "risk_per_unit": 0.014351699363337182,
       "stop_loss": 0.7794483006366628,
       "take_profit": 0.8368550980900115,
-      "bars_held": 6,
+      "bars_held": 29,
       "max_holding_bars": 64,
       "signal_time": "2026-12-19 02:00:00",
       "signal_details": {
@@ -111,10 +111,10 @@
         "swing_high_level": 0.7923,
         "swing_low_level": 0.7152
       },
-      "unrealized_R": -0.2938146830731429,
-      "mfe_R": 0.013935631937149445,
+      "unrealized_R": 0.207767730114064,
+      "mfe_R": 0.6271034371714466,
       "mae_R": 0.5434896455485808,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "DOGE": {
       "market": "DOGE",
@@ -127,7 +127,7 @@
       "risk_per_unit": 0.0008673367068135088,
       "stop_loss": 0.04726266329318649,
       "take_profit": 0.05073201012044053,
-      "bars_held": 23,
+      "bars_held": 46,
       "max_holding_bars": 64,
       "signal_time": "2026-12-18 21:45:00",
       "signal_details": {
@@ -136,10 +136,10 @@
         "swing_high_level": 0.04802,
         "swing_low_level": 0.04537
       },
-      "unrealized_R": 1.510926482997077,
-      "mfe_R": 2.1329663387551947,
+      "unrealized_R": 2.294778929987052,
+      "mfe_R": 2.640266440945623,
       "mae_R": 0.4496523633051514,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "ADA": {
       "market": "ADA",
@@ -152,7 +152,7 @@
       "risk_per_unit": 0.0022476756543477,
       "stop_loss": 0.1296523243456523,
       "take_profit": 0.1386430269630431,
-      "bars_held": 14,
+      "bars_held": 37,
       "max_holding_bars": 64,
       "signal_time": "2026-12-19 00:00:00",
       "signal_details": {
@@ -161,10 +161,10 @@
         "swing_high_level": 0.1315,
         "swing_low_level": 0.1169
       },
-      "unrealized_R": 1.3109720676558858,
-      "mfe_R": 1.4681833624957306,
+      "unrealized_R": 1.7113056292440505,
+      "mfe_R": 2.046558626509211,
       "mae_R": 0.08898080984821637,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "LINK": {
       "market": "LINK",
@@ -184,7 +184,7 @@
       "unrealized_R": 0.0,
       "mfe_R": 0.0,
       "mae_R": 0.0,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "AVAX": {
       "market": "AVAX",
@@ -197,7 +197,7 @@
       "risk_per_unit": 0.09424112924766878,
       "stop_loss": 6.037758870752331,
       "take_profit": 6.414723387743006,
-      "bars_held": 12,
+      "bars_held": 35,
       "max_holding_bars": 64,
       "signal_time": "2026-12-19 00:30:00",
       "signal_details": {
@@ -206,10 +206,10 @@
         "swing_high_level": 6.078,
         "swing_low_level": 5.444
       },
-      "unrealized_R": 0.0482358396624705,
-      "mfe_R": 0.61544254045996,
+      "unrealized_R": 0.6317284234099239,
+      "mfe_R": 0.9125527324061395,
       "mae_R": 0.2440548005272192,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     },
     "LTC": {
       "market": "LTC",
@@ -222,7 +222,7 @@
       "risk_per_unit": 0.7992069350776438,
       "stop_loss": 41.38079306492236,
       "take_profit": 44.57762080523293,
-      "bars_held": 23,
+      "bars_held": 46,
       "max_holding_bars": 64,
       "signal_time": "2026-12-18 21:45:00",
       "signal_details": {
@@ -231,10 +231,10 @@
         "swing_high_level": 42.05,
         "swing_low_level": 39.68
       },
-      "unrealized_R": 0.5293247361009217,
-      "mfe_R": 0.7882814479566513,
+      "unrealized_R": 1.542626753958574,
+      "mfe_R": 2.1145962651535455,
       "mae_R": 0.5130085613686081,
-      "last_processed_bar": "2026-12-19 03:30:00"
+      "last_processed_bar": "2026-12-19 09:15:00"
     }
   },
   "fetch_errors": {}
