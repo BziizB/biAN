@@ -8,21 +8,21 @@ status: Paper Trading Candidate. Not verified live alpha. Not a production heavy
 
 ## Summary
 
-- open_positions: 5 (BTC, SOL, XRP, ADA, AVAX)
+- open_positions: 0 (none)
 - new_signals: 5
 - new_entries: 5
-- closed_trades: 3
-- daily_net_R: 4.5108
-- cumulative_net_R: -7.9866
-- trades: 52
-- avg_R: -0.15358904828259323
-- win_rate: 0.34615384615384615
-- profit_factor: 0.7911010130584736
+- closed_trades: 8
+- daily_net_R: 5.2075
+- cumulative_net_R: -7.2899
+- trades: 57
+- avg_R: -0.12789317273585907
+- win_rate: 0.3508771929824561
+- profit_factor: 0.8134917592256629
 - max_drawdown_R: 18.2582
-- current_drawdown_R: 8.6349
+- current_drawdown_R: 7.9382
 - positive_markets: 5
-- last_60_trades_avg_R: -0.15358904828259323
-- last_60_trades_profit_factor: 0.7911010130584736
+- last_60_trades_avg_R: -0.12789317273585907
+- last_60_trades_profit_factor: 0.8134917592256629
 - mismatch_rate: 0.0000%
 
 ## Warning Monitor
@@ -35,25 +35,20 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 
 | market | trades | net_R | avg_R |
 | --- | --- | --- | --- |
-| XRP | 3 | 1.8687 | 0.6229 |
-| AVAX | 4 | 1.6769 | 0.4192 |
-| ADA | 5 | 0.3024 | 0.0605 |
+| AVAX | 5 | 1.5728 | 0.3146 |
+| XRP | 4 | 1.2441 | 0.3110 |
+| ADA | 6 | 1.0976 | 0.1829 |
+| SOL | 4 | 0.8063 | 0.2016 |
 | LINK | 4 | 0.1388 | 0.0347 |
-| SOL | 3 | 0.0506 | 0.0169 |
 | DOGE | 5 | -2.2503 | -0.4501 |
 | LTC | 9 | -2.3112 | -0.2568 |
-| BTC | 11 | -3.2026 | -0.2911 |
+| BTC | 12 | -3.3282 | -0.2773 |
 | ETH | 8 | -4.2599 | -0.5325 |
 
 ## Last 20 Trades
 
 | trade_id | market | entry_time | exit_time | exit_reason | net_R | mfe_R | mae_R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PT-000033-LTC | LTC | 2026-09-07 00:15:00 | 2026-09-07 01:00:00 | SL | -1.1040 | 0.3744 | 1.4743 |
-| PT-000034-ETH | ETH | 2026-09-14 20:00:00 | 2026-09-14 23:00:00 | SL | -1.1204 | 1.4679 | 1.2008 |
-| PT-000035-AVAX | AVAX | 2026-09-20 14:30:00 | 2026-09-21 06:30:00 | TIME | 0.3763 | 1.5868 | 0.1083 |
-| PT-000036-ETH | ETH | 2026-09-21 00:00:00 | 2026-09-21 16:00:00 | TIME | 1.7702 | 2.2298 | 0.9039 |
-| PT-000037-DOGE | DOGE | 2026-09-30 12:30:00 | 2026-09-30 14:15:00 | SL | -1.0821 | 0.4095 | 1.5318 |
 | PT-000038-BTC | BTC | 2026-10-02 04:15:00 | 2026-10-02 05:30:00 | SL | -1.1736 | 0.1565 | 1.1240 |
 | PT-000039-XRP | XRP | 2026-10-02 10:30:00 | 2026-10-02 14:30:00 | SL | -1.1133 | 0.4336 | 1.1301 |
 | PT-000040-LTC | LTC | 2026-10-04 14:30:00 | 2026-10-04 21:15:00 | SL | -1.1325 | 1.0620 | 1.0620 |
@@ -69,15 +64,20 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 | PT-000050-ETH | ETH | 2026-12-18 21:45:00 | 2026-12-19 13:45:00 | TIME | 0.9768 | 1.8587 | 0.5638 |
 | PT-000051-DOGE | DOGE | 2026-12-18 21:45:00 | 2026-12-19 13:45:00 | TIME | 2.1807 | 2.8709 | 0.4497 |
 | PT-000052-LTC | LTC | 2026-12-18 21:45:00 | 2026-12-19 13:45:00 | TIME | 1.3533 | 2.1146 | 0.5130 |
+| PT-000053-BTC | BTC | 2026-12-19 01:15:00 | 2026-12-19 17:15:00 | TIME | -0.1255 | 0.7622 | 0.1794 |
+| PT-000054-SOL | SOL | 2026-12-19 00:30:00 | 2026-12-19 16:30:00 | TIME | 0.7558 | 1.1754 | 0.3291 |
+| PT-000055-XRP | XRP | 2026-12-19 02:00:00 | 2026-12-19 18:00:00 | TIME | -0.6246 | 0.6271 | 0.6898 |
+| PT-000056-ADA | ADA | 2026-12-19 00:00:00 | 2026-12-19 16:00:00 | TIME | 0.7952 | 2.0466 | 0.0890 |
+| PT-000057-AVAX | AVAX | 2026-12-19 00:30:00 | 2026-12-19 16:30:00 | TIME | -0.1041 | 0.9126 | 0.2441 |
 
 ## Risk Mapping
 
 | risk_per_trade | estimated_return_pct | current_drawdown_pct | historical_max_dd_pct_estimate |
 | --- | --- | --- | --- |
-| 0.10% | -0.80% | 0.86% | 3.99% |
-| 0.25% | -2.00% | 2.16% | 9.97% |
-| 0.50% | -3.99% | 4.32% | 19.94% |
-| 1.00% | -7.99% | 8.63% | 39.88% |
+| 0.10% | -0.73% | 0.79% | 3.99% |
+| 0.25% | -1.82% | 1.98% | 9.97% |
+| 0.50% | -3.64% | 3.97% | 19.94% |
+| 1.00% | -7.29% | 7.94% | 39.88% |
 
 Default recommendation: paper trading or small observation at 0.1% - 0.25% risk per trade. 0.5% is not recommended. 1.0% is forbidden.
 
