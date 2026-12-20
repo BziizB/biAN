@@ -1,6 +1,6 @@
 # Paper Trading Daily Report
 
-date: 2026-12-19
+date: 2026-12-20
 
 strategy: Swing Bullish BOS + strong ADX
 
@@ -9,10 +9,10 @@ status: Paper Trading Candidate. Not verified live alpha. Not a production heavy
 ## Summary
 
 - open_positions: 0 (none)
-- new_signals: 5
-- new_entries: 5
-- closed_trades: 8
-- daily_net_R: 5.2075
+- new_signals: 0
+- new_entries: 0
+- closed_trades: 0
+- daily_net_R: 0.0000
 - cumulative_net_R: -7.2899
 - trades: 57
 - avg_R: -0.12789317273585907
