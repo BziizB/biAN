@@ -8,21 +8,21 @@ status: Paper Trading Candidate. Not verified live alpha. Not a production heavy
 
 ## Summary
 
-- open_positions: 3 (BTC, ETH, SOL)
+- open_positions: 0 (none)
 - new_signals: 3
 - new_entries: 3
-- closed_trades: 0
-- daily_net_R: 0.0000
-- cumulative_net_R: -10.5564
-- trades: 60
-- avg_R: -0.17594072466800323
-- win_rate: 0.3333333333333333
-- profit_factor: 0.7507498054679561
+- closed_trades: 3
+- daily_net_R: -3.3435
+- cumulative_net_R: -13.8999
+- trades: 63
+- avg_R: -0.22063370193800474
+- win_rate: 0.31746031746031744
+- profit_factor: 0.6958193644103365
 - max_drawdown_R: 18.2582
-- current_drawdown_R: 11.2047
-- positive_markets: 5
-- last_60_trades_avg_R: -0.17594072466800323
-- last_60_trades_profit_factor: 0.7507498054679561
+- current_drawdown_R: 14.5482
+- positive_markets: 4
+- last_60_trades_avg_R: -0.24247005608524935
+- last_60_trades_profit_factor: 0.6649008401283553
 - mismatch_rate: 0.0000%
 
 ## Warning Monitor
@@ -40,21 +40,18 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 | --- | --- | --- | --- |
 | AVAX | 5 | 1.5728 | 0.3146 |
 | ADA | 6 | 1.0976 | 0.1829 |
-| SOL | 4 | 0.8063 | 0.2016 |
 | XRP | 5 | 0.1599 | 0.0320 |
 | LINK | 4 | 0.1388 | 0.0347 |
+| SOL | 5 | -0.3106 | -0.0621 |
 | DOGE | 5 | -2.2503 | -0.4501 |
 | LTC | 9 | -2.3112 | -0.2568 |
-| BTC | 13 | -4.4217 | -0.3401 |
-| ETH | 9 | -5.3487 | -0.5943 |
+| BTC | 14 | -5.5328 | -0.3952 |
+| ETH | 10 | -6.4642 | -0.6464 |
 
 ## Last 20 Trades
 
 | trade_id | market | entry_time | exit_time | exit_reason | net_R | mfe_R | mae_R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PT-000041-LINK | LINK | 2026-10-11 15:45:00 | 2026-10-11 21:15:00 | SL | -1.1382 | 0.8194 | 1.4373 |
-| PT-000042-AVAX | AVAX | 2026-10-11 15:30:00 | 2026-10-12 07:30:00 | TIME | 1.4618 | 1.9522 | 0.0861 |
-| PT-000043-BTC | BTC | 2026-10-19 00:30:00 | 2026-10-19 14:00:00 | SL | -1.2193 | 1.2253 | 1.1049 |
 | PT-000044-LTC | LTC | 2026-10-20 14:00:00 | 2026-10-20 15:15:00 | SL | -1.0925 | 0.4429 | 1.0109 |
 | PT-000045-BTC | BTC | 2026-10-21 09:00:00 | 2026-10-22 01:00:00 | TIME | 1.0570 | 2.3813 | 0.5075 |
 | PT-000046-BTC | BTC | 2026-11-23 05:30:00 | 2026-11-23 14:15:00 | TP | 2.8888 | 3.1793 | 0.7132 |
@@ -72,15 +69,18 @@ If WARNING is triggered, pause new live-position recommendations and continue pa
 | PT-000058-BTC | BTC | 2026-12-24 15:00:00 | 2026-12-24 18:15:00 | SL | -1.0935 | 0.0992 | 1.4048 |
 | PT-000059-ETH | ETH | 2026-12-24 15:00:00 | 2026-12-24 15:45:00 | SL | -1.0888 | 0.0000 | 1.1383 |
 | PT-000060-XRP | XRP | 2026-12-24 14:45:00 | 2026-12-24 19:15:00 | SL | -1.0842 | 0.9164 | 1.0277 |
+| PT-000061-BTC | BTC | 2026-12-25 08:45:00 | 2026-12-25 15:00:00 | SL | -1.1111 | 0.8924 | 1.3127 |
+| PT-000062-ETH | ETH | 2026-12-25 10:15:00 | 2026-12-25 13:00:00 | SL | -1.1155 | 0.7256 | 1.0421 |
+| PT-000063-SOL | SOL | 2026-12-25 09:30:00 | 2026-12-25 13:15:00 | SL | -1.1169 | 0.4843 | 1.1576 |
 
 ## Risk Mapping
 
 | risk_per_trade | estimated_return_pct | current_drawdown_pct | historical_max_dd_pct_estimate |
 | --- | --- | --- | --- |
-| 0.10% | -1.06% | 1.12% | 3.99% |
-| 0.25% | -2.64% | 2.80% | 9.97% |
-| 0.50% | -5.28% | 5.60% | 19.94% |
-| 1.00% | -10.56% | 11.20% | 39.88% |
+| 0.10% | -1.39% | 1.45% | 3.99% |
+| 0.25% | -3.47% | 3.64% | 9.97% |
+| 0.50% | -6.95% | 7.27% | 19.94% |
+| 1.00% | -13.90% | 14.55% | 39.88% |
 
 Default recommendation: paper trading or small observation at 0.1% - 0.25% risk per trade. 0.5% is not recommended. 1.0% is forbidden.
 
